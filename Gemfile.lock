@@ -95,7 +95,7 @@ GEM
     pry-byebug (3.10.1)
       byebug (~> 11.0)
       pry (>= 0.13, < 0.15)
-    psych (5.5.0)
+    psych (5.5.1)
       date
       stringio
     racc (1.8.1)
