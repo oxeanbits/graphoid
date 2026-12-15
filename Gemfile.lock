@@ -95,7 +95,7 @@ GEM
     pry-byebug (3.10.1)
       byebug (~> 11.0)
       pry (>= 0.13, < 0.15)
-    psych (5.5.3)
+    psych (5.5.4)
       date
       stringio
     racc (1.8.1)
@@ -149,7 +149,7 @@ GEM
       rspec-support (~> 3.13)
     rspec-support (3.13.8)
     securerandom (0.3.2)
-    stringio (3.2.0)
+    stringio (3.2.1)
     thor (1.5.0)
     tsort (0.2.0)
     tzinfo (2.0.6)
